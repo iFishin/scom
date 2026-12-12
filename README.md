@@ -1,3 +1,9 @@
+> [!WARNING]
+> **本项目已暂停维护。** 初代 SCOM（Python + PySide6）不再接收新功能与问题修复，代码与历史版本保留，仍可查阅和下载。
+>
+> 后续开发已迁移到重写版 **[SCOM-T](https://github.com/iFishin/SCOM-T)** —— Rust + Tauri 2 + React，支持 Windows / macOS / Linux。
+> [仓库](https://github.com/iFishin/SCOM-T) · [下载最新版本](https://github.com/iFishin/SCOM-T/releases/latest) · [在线文档](https://ifishin.github.io/SCOM-T/)
+
 <div align="center">
   <h1>SCOM</h1>
   <p><i>一款适合你的开源串口通信工具</i></p>
@@ -5,6 +11,7 @@
   ![Platform](https://img.shields.io/badge/平台-Windows-orange)
   ![License](https://img.shields.io/badge/许可证-MIT-green)
   ![Language](https://img.shields.io/badge/语言-Python-yellow)
+  ![Status](https://img.shields.io/badge/状态-暂停维护-red)
 
 </div>
 <p align="center">
@@ -45,6 +52,22 @@ SCOM 是一个功能强大且易于扩展的开源串口通信工具，专为需
 - **主题支持**：多种UI主题，支持个性化定制
 
 无论您是嵌入式开发工程师、IoT设备调试人员，还是学习串口通信的初学者，SCOM 都能为您提供便捷高效的串口通信解决方案。
+
+### 🔁 迁移到 SCOM-T
+
+SCOM 已经完成它的使命，后续开发转向 **SCOM-T**：
+
+| | SCOM（本仓库） | SCOM-T（推荐） |
+| --- | --- | --- |
+| 技术栈 | Python + PySide6 | Rust + Tauri 2 + React |
+| 支持平台 | Windows | Windows / macOS / Linux |
+| 运行方式 | 需自备 Python 环境 | 下载安装包即用，无需 Python |
+| 维护状态 | **已暂停** | 活跃开发 |
+| 新增能力 | — | 多标签页会话、可选字符编码（GB18030 / Big5 / Shift_JIS 等）、无损 HEX 显示 |
+
+- 仓库：[github.com/iFishin/SCOM-T](https://github.com/iFishin/SCOM-T)
+- 下载：[最新版本](https://github.com/iFishin/SCOM-T/releases/latest)
+- 文档：[ifishin.github.io/SCOM-T](https://ifishin.github.io/SCOM-T/)
 
 ## 二、系统要求
 
@@ -259,6 +282,7 @@ python Window.py
 ## 联系方式
 
 - **项目地址**：[https://github.com/ifishin/SCOM](https://github.com/ifishin/SCOM)
+- **后续项目（推荐使用）**：[SCOM-T](https://github.com/iFishin/SCOM-T)
 - **问题反馈**：[GitHub Issues](https://github.com/ifishin/SCOM/issues)
 - **更新日志**：查看 [CHANGELOG.md](./CHANGELOG.md)
 - **开发计划**：查看 [ROADMAP.md](./ROADMAP.md)
@@ -271,7 +295,7 @@ python Window.py
 
 <div align="center">
 
-**如果这个项目对您有帮助，请考虑给它一个 ⭐**
+**本项目已暂停维护 · 后续开发与下载请前往 [SCOM-T](https://github.com/iFishin/SCOM-T)**
 
 Made with ❤️ by [iFishin](https://github.com/ifishin)
 

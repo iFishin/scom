@@ -1,3 +1,9 @@
+> [!WARNING]
+> **This project is no longer actively maintained.** SCOM (Python + PySide6) will not receive new features or bug fixes. The code and past releases stay available for reference and download.
+>
+> Development continues in the rewritten **[SCOM-T](https://github.com/iFishin/SCOM-T)** — Rust + Tauri 2 + React, running on Windows / macOS / Linux.
+> [Repository](https://github.com/iFishin/SCOM-T) · [Latest release](https://github.com/iFishin/SCOM-T/releases/latest) · [Docs](https://ifishin.github.io/SCOM-T/)
+
 <div align="center">
   <h1>SCOM</h1>
   <p><i>An Open Source Serial Communication Tool for You</i></p>
@@ -5,6 +11,7 @@
   ![Platform](https://img.shields.io/badge/Platform-Windows-orange)
   ![License](https://img.shields.io/badge/License-MIT-green)
   ![Language](https://img.shields.io/badge/Language-Python-yellow)
+  ![Status](https://img.shields.io/badge/status-unmaintained-red)
 
 </div>
 <p align="center">
@@ -45,6 +52,22 @@ SCOM is a powerful and easily extensible open-source serial communication tool d
 - **Theme Support**: Multiple UI themes available with personalization options
 
 Whether you're an embedded development engineer, IoT device debugger, or a beginner learning serial communication, SCOM provides you with a convenient and efficient serial communication solution.
+
+### 🔁 Migrating to SCOM-T
+
+SCOM has served its purpose; further development moved to **SCOM-T**:
+
+| | SCOM (this repo) | SCOM-T (recommended) |
+| --- | --- | --- |
+| Stack | Python + PySide6 | Rust + Tauri 2 + React |
+| Platforms | Windows | Windows / macOS / Linux |
+| How to run | Bring your own Python | Installer only, no Python needed |
+| Status | **Unmaintained** | Actively developed |
+| New capabilities | — | Multi-tab sessions, selectable charsets (GB18030 / Big5 / Shift_JIS, etc.), lossless HEX display |
+
+- Repository: [github.com/iFishin/SCOM-T](https://github.com/iFishin/SCOM-T)
+- Download: [latest release](https://github.com/iFishin/SCOM-T/releases/latest)
+- Docs: [ifishin.github.io/SCOM-T](https://ifishin.github.io/SCOM-T/)
 
 ## System Requirements
 
@@ -263,6 +286,7 @@ We welcome any form of contribution!
 ## Contact
 
 - **Project Repository**: [https://github.com/ifishin/SCOM](https://github.com/ifishin/SCOM)
+- **Successor project (recommended)**: [SCOM-T](https://github.com/iFishin/SCOM-T)
 - **Issue Feedback**: [GitHub Issues](https://github.com/ifishin/SCOM/issues)
 - **Changelog**: View [CHANGELOG.md](./CHANGELOG.md)
 - **Development Roadmap**: View [ROADMAP.md](./ROADMAP.md)
@@ -275,7 +299,7 @@ This project is licensed under the [MIT License](./LICENSE) - see the LICENSE fi
 
 <div align="center">
 
-**If this project helps you, please consider giving it a ⭐**
+**This project is unmaintained · For development and downloads, see [SCOM-T](https://github.com/iFishin/SCOM-T)**
 
 Made with ❤️ by [iFishin](https://github.com/ifishin)
 
