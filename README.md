@@ -63,7 +63,7 @@ SCOM 已经完成它的使命，后续开发转向 **SCOM-T**：
 | 支持平台 | Windows | Windows / macOS / Linux |
 | 运行方式 | 需自备 Python 环境 | 下载安装包即用，无需 Python |
 | 维护状态 | **已暂停** | 活跃开发 |
-| 新增能力 | — | 多标签页会话、可选字符编码（GB18030 / Big5 / Shift_JIS 等）、无损 HEX 显示 |
+| 新增能力 | — | 多标签页会话、可选字符编码（GB18030 / Big5 / Shift_JIS 等）、无损 HEX 显示、多串口关联成指令组共享进度 |
 
 - 仓库：[github.com/iFishin/SCOM-T](https://github.com/iFishin/SCOM-T)
 - 下载：[最新版本](https://github.com/iFishin/SCOM-T/releases/latest)

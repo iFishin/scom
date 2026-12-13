@@ -63,7 +63,7 @@ SCOM has served its purpose; further development moved to **SCOM-T**:
 | Platforms | Windows | Windows / macOS / Linux |
 | How to run | Bring your own Python | Installer only, no Python needed |
 | Status | **Unmaintained** | Actively developed |
-| New capabilities | — | Multi-tab sessions, selectable charsets (GB18030 / Big5 / Shift_JIS, etc.), lossless HEX display |
+| New capabilities | — | Multi-tab sessions, selectable charsets (GB18030 / Big5 / Shift_JIS, etc.), lossless HEX display, command groups that share progress across ports |
 
 - Repository: [github.com/iFishin/SCOM-T](https://github.com/iFishin/SCOM-T)
 - Download: [latest release](https://github.com/iFishin/SCOM-T/releases/latest)
